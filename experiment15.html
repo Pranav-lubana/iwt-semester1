@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <!-- Viewport Meta Tag -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Body */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            font-size: 1rem;
+        }
+
+        /* Header */
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+
+            padding: 2vh 2vw;
+            min-height: 15vh;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        header p {
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: black;
+
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+
+            gap: 2vw;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            margin: 3vh auto;
+
+            display: flex;
+            gap: 20px;
+        }
+
+        /* News Section */
+        .news-section {
+            width: 70%;
+        }
+
+        /* News Card */
+        .news-card {
+            background-color: white;
+
+            padding: 2%;
+            margin-bottom: 20px;
+
+            border-radius: 10px;
+        }
+
+        .news-card h2 {
+            color: darkblue;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .news-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 30%;
+            background-color: white;
+
+            padding: 2%;
+            border-radius: 10px;
+
+            height: fit-content;
+        }
+
+        .sidebar h2 {
+            color: darkred;
+            margin-bottom: 15px;
+        }
+
+        .sidebar p {
+            margin-bottom: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: black;
+            color: white;
+
+            text-align: center;
+            padding: 2vh;
+
+            min-height: 10vh;
+        }
+
+        /* TABLET BREAKPOINT */
+        @media (max-width: 768px) {
+
+            .container {
+                width: 95%;
+                flex-direction: column;
+            }
+
+            .news-section {
+                width: 100%;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+        }
+
+        /* MOBILE BREAKPOINT */
+        @media (max-width: 480px) {
+
+            header {
+                padding: 20px 10px;
+            }
+
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .container {
+                width: 95%;
+                margin: 15px auto;
+            }
+
+            .news-card {
+                padding: 15px;
+            }
+
+            .news-card h2 {
+                font-size: 1.2rem;
+            }
+
+            .news-card p {
+                font-size: 0.9rem;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>DAILY NEWS PORTAL</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Technology</a>
+        <a href="#">Sports</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- News Section -->
+        <div class="news-section">
+
+            <div class="news-card">
+                <h2>Technology News</h2>
+
+                <p>
+                    Technology is changing the world.
+                    New inventions in artificial intelligence
+                    and computers are making our lives easier.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <h2>Sports News</h2>
+
+                <p>
+                    Sports help people stay active and healthy.
+                    Many international tournaments are
+                    organized every year.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <h2>Education News</h2>
+
+                <p>
+                    Education plays an important role
+                    in building a successful future.
+                    Students are learning new skills
+                    through digital platforms.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <h2>Latest Updates</h2>
+
+            <p>• New technology developments</p>
+
+            <p>• International sports events</p>
+
+            <p>• Education and career news</p>
+
+            <p>• Science and research updates</p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Daily News Portal | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

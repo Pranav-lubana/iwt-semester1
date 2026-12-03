@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+
+        /* 1. Element Selector */
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            color: black;
+        }
+
+        /* 2. Class Selector */
+        .profile {
+            background-color: white;
+            width: 350px;
+            padding: 20px;
+            margin: 50px auto;
+            text-align: center;
+            border: 2px solid black;
+        }
+
+        /* 3. ID Selector */
+        #heading {
+            color: blue;
+            font-size: 30px;
+        }
+
+        /* Class Selector */
+        .name {
+            color: green;
+            font-size: 22px;
+        }
+
+        /* 4. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 10px;
+        }
+
+        /* 5. Combined Selector */
+        .profile p {
+            color: darkgreen;
+            font-size: 18px;
+        }
+
+        /* Button Class */
+        .btn {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hover Effect */
+        .btn:hover {
+            background-color: darkblue;
+        }
+
+        /* 6. Specificity Example */
+        p {
+            color: red;
+        }
+
+        .info {
+            color: purple;
+        }
+
+        #special {
+            color: orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1 id="heading">Student Profile</h1>
+
+        <h2 class="name">Rahul Sharma</h2>
+
+        <p class="info">Course: B.Tech Computer Science</p>
+
+        <p class="info">Year: First Year</p>
+
+        <p id="special">College: ABC Engineering College</p>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button class="btn">View Profile</button>
+
+    </div>
+
+</body>
+</html>

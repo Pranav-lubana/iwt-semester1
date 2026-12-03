@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            padding: 30px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 350px;
+            background-color: white;
+            padding: 25px;
+            margin: 30px auto;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px gray;
+        }
+
+        /* Heading */
+        h1 {
+            text-align: center;
+            color: darkblue;
+            margin-bottom: 25px;
+        }
+
+        /* Pseudo-element BEFORE */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element AFTER */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Form Labels */
+        label {
+            display: block;
+            margin: 12px 0 5px;
+            font-weight: bold;
+        }
+
+        /* Input Styling */
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid gray;
+            border-radius: 5px;
+        }
+
+        /* Pseudo-class FOCUS */
+        input:focus {
+            border-color: blue;
+            outline: none;
+            background-color: lightyellow;
+        }
+
+        /* Button */
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class HOVER */
+        button:hover {
+            background-color: darkblue;
+        }
+
+        /* Pseudo-class ACTIVE */
+        button:active {
+            background-color: green;
+        }
+
+        /* Pseudo-element BEFORE */
+        .note::before {
+            content: "NOTE: ";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element AFTER */
+        .note::after {
+            content: " ✔";
+            color: green;
+        }
+
+        /* FIRST CHILD */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* NTH CHILD */
+        li:nth-child(2) {
+            color: blue;
+        }
+
+        /* FIRST LETTER */
+        .description::first-letter {
+            font-size: 25px;
+            color: red;
+            font-weight: bold;
+        }
+
+        /* TEXT SELECTION */
+        ::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+
+        <form>
+
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password">
+
+            <button type="button">Register Now</button>
+
+        </form>
+
+        <br>
+
+        <p class="note">
+            Fill all details carefully.
+        </p>
+
+        <br>
+
+        <p class="description">
+            Welcome to our student registration portal.
+        </p>
+
+        <br>
+
+        <h3>Available Courses:</h3>
+
+        <ul>
+            <li>Computer Science</li>
+            <li>Mechanical Engineering</li>
+            <li>Civil Engineering</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

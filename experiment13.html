@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Body Styling */
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Main Card */
+        .card {
+            width: 300px;
+            height: 420px;
+            background-color: white;
+
+            margin: 50px auto;
+            padding: 20px;
+
+            border: 2px solid black;
+            border-radius: 15px;
+
+            text-align: center;
+        }
+
+        /* Product Image */
+        .product-img {
+            width: 150px;
+            height: 150px;
+
+            background-color: lightgray;
+
+            margin: 10px auto;
+            border-radius: 10px;
+        }
+
+        /* Product Heading */
+        h2 {
+            color: darkblue;
+            margin: 15px 0;
+        }
+
+        /* Product Description */
+        p {
+            color: gray;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        /* Price */
+        .price {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Button */
+        button {
+            background-color: blue;
+            color: white;
+
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+
+            cursor: pointer;
+        }
+
+        /* Hover Effect */
+        button:hover {
+            background-color: darkblue;
+        }
+
+        /* Card Hover */
+        .card:hover {
+            border-color: blue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="product-img">
+            <h1>💻</h1>
+        </div>
+
+        <h2>Laptop</h2>
+
+        <p>
+            This is a powerful laptop
+            for students and programmers.
+        </p>
+
+        <p class="price">₹45,000</p>
+
+        <button>Buy Now</button>
+
+    </div>
+
+</body>
+</html>
